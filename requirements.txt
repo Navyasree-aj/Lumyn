@@ -1,0 +1,9 @@
+streamlit
+ollama
+pymupdf
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+sqlite3
+python-dotenv
